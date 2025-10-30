@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teoría de Grafos - Caminos</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  <h1> Teoría de Grafos - Cálculo de Camino</h1>
+
+  <img src="img.jpg" alt="Grafo">
+
+  <div class="panel">
+    <h3>Selecciona los tramos del camino uno por uno:</h3>
+
+    <select id="segmento">
+      <option value="">-- Selecciona un tramo --</option>
+      <option value="Entrada-F">Entrada → F (14)</option>
+      <option value="Entrada-O">Entrada → O (8)</option>
+      <option value="Entrada-S">Entrada → S (12)</option>
+      <option value="Entrada-S">Entrada → G (2)</option>
+      <option value="F-G">F → G (10)</option>
+      <option value="F-O">F → O (6)</option>
+      <option value="G-R">G → R (5)</option>
+      <option value="G-O">G → O (3)</option>
+      <option value="R-O">R → O (5)</option>
+      <option value="R-A">R → A (7)</option>
+      <option value="R-S">R → S (1)</option>
+      <option value="O-S">O → S (4)</option>
+      <option value="O-S">F → Salida (3)</option>
+      <option value="O-Salida">O → Salida (6)</option>
+      <option value="S-Salida">S → Salida (15)</option>
+      <option value="S-Salida">R → Salida (9)</option>
+
+    </select>
+
+    <button onclick="agregarTramo()">Agregar Tramo</button>
+    <button onclick="calcularTotal()">Calcular Total</button>
+    <button onclick="reiniciar()">Reiniciar</button>
+  </div>
+
+  <div id="listaTramos"></div>
+  <div id="resultado"></div>
+
+  <script src="java.js"></script>
+</body>
+</html>
